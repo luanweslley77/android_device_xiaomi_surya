@@ -1,2 +1,1 @@
-allow toolbox per_boot_file:dir create_dir_perms;
-allow toolbox per_boot_file:file create_file_perms;
+# per_boot_file rules are provided by system/sepolicy/private/toolbox.te.

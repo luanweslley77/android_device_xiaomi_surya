@@ -1,2 +1,2 @@
-allow init per_boot_file:file ioctl;
-allowxperm init per_boot_file:file ioctl { F2FS_IOC_SET_PIN_FILE };
+# per_boot_file is a platform-private type; the init rules live in
+# parts/sepolicy/private/init.te (system_ext private policy).

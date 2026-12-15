@@ -1,2 +1,6 @@
 allow init sysfs_lcd_feature:{ file lnk_file } rw_file_perms;
 allow init sysfs_devices_system_cpu:{ file lnk_file } rw_file_perms;
+
+# Allow init to pin /data/per_boot/zram_swap for the zram backing device.
+allow init per_boot_file:file ioctl;
+allowxperm init per_boot_file:file ioctl { F2FS_IOC_SET_PIN_FILE };

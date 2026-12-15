@@ -1,1 +1,1 @@
-allow kernel per_boot_file:file r_file_perms;
+# per_boot_file rules are provided by system/sepolicy/private/kernel.te.
