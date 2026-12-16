@@ -44,6 +44,7 @@ PRODUCT_PACKAGES += \
     libqcompostprocbundle \
     libqcomvisualizer \
     libqcomvoiceprocessing \
+    libqti_vndfwk_detect.vendor \
     libvolumelistener
 
 PRODUCT_COPY_FILES += \
