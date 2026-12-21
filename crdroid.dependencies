@@ -1,6 +1,6 @@
 [
    {
-      "repository":"luanweslley77/android_kernel_xiaomi_surya",
+      "repository":"crdroidandroid/android_kernel_xiaomi_surya",
       "target_path":"kernel/xiaomi/surya",
       "branch":"17.0"
    },
