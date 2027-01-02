@@ -117,6 +117,9 @@ persist.vendor.camera.logInfoMask=false
 persist.vendor.camera.perflock.enable=0
 persist.vendor.qti.telephony.vt_cam_interface=1
 vendor.camera.remapid=0 1 21 22 25 61 100 101
+# Aux camera allowlist (read by Camera.shouldExposeAuxCamera in frameworks/base)
+vendor.camera.aux.packagelist=com.android.camera,org.codeaurora.snapcam,com.google.android.GoogleCameraEng,org.lineageos.aperture,org.lineageos.aperture.dev
+vendor.camera.aux.packageexcludelist=org.telegram.messenger,com.microsoft.teams,com.discord,org.thunderdog.challegram,org.telegram.plus,tw.nekomimi.nekogram,us.zoom.videomeetings
 
 # Chipset
 ro.soc.manufacturer=QTI
